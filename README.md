@@ -1,51 +1,47 @@
-# 👋 Hola, soy Gonzalo Cendón
+# Hola, soy Gonzalo Cendón 👋
 
-**De la Automatización Industrial al Desarrollo Mobile Nativo.** 
-Con más de 12 años de experiencia diseñando soluciones de software críticas en entornos industriales, hoy aplico esa rigurosidad técnica en la creación de experiencias móviles robustas con **Kotlin** y **Jetpack Compose**. Mi enfoque se centra en la escalabilidad, la arquitectura limpia y la entrega de productos listos para producción.
+[Español](#español) | [English](#english)
 
----
+## Español
 
-## 🚀 Portfolio & Apps
-> **[👉 EXPLORAR MIS APPS](https://gcendon91.github.io)** 
+Desarrollador de software en Buenos Aires. Trabajo en X-Plan, partner de Siemens PLM: empecé en CAM y capacitación, y desde 2020 me dedico principalmente a programar.
 
----
+- **Teamcenter y .NET:** herramientas e integraciones en C# y C++ sobre la API SOA de Teamcenter (cargas masivas, estados, revisiones, interfaces con ERP).
+- **Android:** apps en Kotlin y Jetpack Compose. En X-Plan desarrollo un visor de modelos 3D (JT) y PDFs para Android y Windows, con parser propio del formato JT y render en OpenGL (código privado).
 
-## 🛠️ Proyectos Destacados (Public)
+### Proyectos
 
-* **📦 Stock Master (En Google Play - Beta)**: Sistema de inventario colaborativo en tiempo real. 
-    * **Tech:** Jetpack Compose, Firebase (Auth, Firestore, Storage), MVVM.
-    * **Highlights:** Implementación de **Google Credential Manager**, sistema de iconos dinámicos desde la nube y gestión profesional de versiones en **Google Play Console**.
-* **🎬 CineStack**: Explorador de cine moderno.
-    * **Tech:** Room, Retrofit, DataStore, Navigation Component.
-    * **Focus:** Offline-first y manejo avanzado de estados de UI.
-* **📱 DolarARG**: Monitor de divisas en tiempo real. 
-    * **Focus:** Networking eficiente y Clean Architecture.
+- **[Stock Master: Tu Alacena](https://github.com/gcendon91/stock-master)**: stock de la alacena y lista de compras compartida. Publicada en [Google Play](https://play.google.com/store/apps/details?id=com.gcendon.stockmaster). Kotlin, Compose, Firebase.
+- **[DolarARG](https://github.com/gcendon91/DolarArg)**: cotizaciones del dólar en Argentina, con historial, gráficos y conversor. Proyecto de práctica.
+- **[CineStack](https://github.com/gcendon91/CineStack)**: explorador de películas con la API de TMDB, con Room, Retrofit y modo sin conexión. Proyecto de práctica.
 
-## 🏗️ Actualmente trabajando en:
-* **Digital Health Solutions**: Optimizando flujos de trabajo para profesionales de la salud mediante herramientas de productividad móvil de alto rendimiento.
+### Stack
 
----
+Kotlin · Jetpack Compose · MVVM · Room · Retrofit · Firebase · C# · .NET / ASP.NET Core · WPF · C++ · SQL Server · Git
 
-## 💻 My Tech Stack
+### Contacto
 
-**Mobile:** Kotlin, Jetpack Compose, Material 3, Coroutines, Flow.
-**Architecture:** MVVM, Clean Architecture, Dependency Injection.
-**Backend & Tools:** Firebase, MySQL, Git, Google Play Console.
-
-[![My Skills](https://skillicons.dev/icons?i=kotlin,androidstudio,firebase,git,mysql,cs,dotnet,cpp,html,css&perline=10)](https://skillicons.dev)
+[LinkedIn](https://www.linkedin.com/in/gonzalocendon/)
 
 ---
 
-## 📊 GitHub Stats:
+## English
 
-![](https://github-readme-stats.vercel.app/api?username=gcendon91&theme=vue-dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+Software developer based in Buenos Aires. I work at X-Plan, a Siemens PLM partner: I started in CAM and training, and since 2020 my main work has been programming.
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=gcendon91&theme=vue-dark&hide_border=false)<br/>
+- **Teamcenter and .NET:** tools and integrations in C# and C++ on the Teamcenter SOA API (bulk data loading, status changes, revisions, ERP interfaces).
+- **Android:** apps in Kotlin and Jetpack Compose. At X-Plan I'm developing a viewer for 3D models (JT) and PDFs for Android and Windows, with a custom JT file parser and OpenGL rendering (private code).
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=gcendon91&theme=vue-dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### Projects
 
----
+- **[Stock Master: Tu Alacena](https://github.com/gcendon91/stock-master)**: shared household pantry stock and shopping list. Published on [Google Play](https://play.google.com/store/apps/details?id=com.gcendon.stockmaster). Kotlin, Compose, Firebase.
+- **[DolarARG](https://github.com/gcendon91/DolarArg)**: Argentine dollar exchange rates, with history, charts and a converter. Practice project.
+- **[CineStack](https://github.com/gcendon91/CineStack)**: movie explorer using the TMDB API, with Room, Retrofit and offline support. Practice project.
 
-## 🌐 Contacto
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gonzalocendon/) 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gonzacendon@gmail.com)
+### Stack
+
+Kotlin · Jetpack Compose · MVVM · Room · Retrofit · Firebase · C# · .NET / ASP.NET Core · WPF · C++ · SQL Server · Git
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/gonzalocendon/)
